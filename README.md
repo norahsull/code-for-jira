@@ -1,6 +1,65 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
+# React Reminder App
+
+A web application for managing personal tasks and reminders, developed as part of a university team project at Jouf University in 2025.
+
+## Features
+
+- Create personal tasks and reminders.
+- Select reminder dates and times.
+- Display relative time for each reminder.
+- Remove individual reminders.
+- Clear all reminders.
+
+## Technologies
+
+- JavaScript
+- React
+- Redux
+- Bootstrap
+- CSS
+- Moment.js
+- React Datepicker
+
+## Project Structure
+
+- `src/components/` — React application components.
+- `src/actions/` — Redux actions.
+- `src/reducers/` — Redux state management.
+- `src/types.js` — Action type definitions.
+- `src/index.css` — Application styling.
+- `public/` — Public assets.
+- `package.json` — Project dependencies and configuration.
+
+## Installation and Usage
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the application:
+
+```bash
+npm start
+```
+
+Open http://localhost:3000 in your browser.
+
+## Project Context
+
+- University: Jouf University
+- Year: 2025
+- Project Type: Collaborative Academic Project
+
+## Acknowledgments
+
+This repository documents a collaborative university project.
+Credit belongs to all contributing team members and the
+original authors of any reused code.
 
 In the project directory, you can run:
 
